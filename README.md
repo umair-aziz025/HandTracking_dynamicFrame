@@ -1,10 +1,20 @@
 # HandTracking Dynamic Frame
 
+![Build](https://img.shields.io/badge/Build-Vite%20%2B%20TypeScript-646CFF?style=flat-square&logo=vite&logoColor=white)
+![License](https://img.shields.io/badge/License-Custom-lightgrey?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-React%2018%20%7C%20R3F%20%7C%20MediaPipe-0ea5e9?style=flat-square&logo=react&logoColor=white)
+
 Interactive webcam app built with React, React Three Fiber, WebGL shaders, and MediaPipe hand tracking.
 
 When two hands are detected, the app creates a dynamic box between the hands. Inside that box, a shader effect is applied to the live camera feed. Outside the box, the normal mirrored camera feed is shown.
 
 Bringing both hands together (clap or prayer gesture) switches to the next effect.
+
+## Demo GIF
+
+![Dynamic Frame Demo](./public/demo.gif)
+
+If the preview does not show, add your short screen recording gif at `public/demo.gif` and push again.
 
 ## Features
 
@@ -103,6 +113,10 @@ dynamic-frame/
 - `npm run build` - type-check and build production bundle
 - `npm run preview` - preview built app locally
 - `npm run lint` - run lint checks
+
+## Contributing
+
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md) before opening pull requests.
 
 ## License
 
