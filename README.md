@@ -10,12 +10,6 @@ When two hands are detected, the app creates a dynamic box between the hands. In
 
 Bringing both hands together (clap or prayer gesture) switches to the next effect.
 
-## Demo GIF
-
-![Dynamic Frame Demo](./public/demo.gif)
-
-If the preview does not show, add your short screen recording gif at `public/demo.gif` and push again.
-
 ## Features
 
 - Real-time hand detection using MediaPipe Tasks Vision
